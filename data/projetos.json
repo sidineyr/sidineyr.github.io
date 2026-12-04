@@ -1,5 +1,38 @@
 [
   {
+    "id": "math",
+    "nome": "Math! · Uma pergunta, muitas descobertas",
+    "area": "Matemática",
+    "descricao_pt": "Dos primeiros números às perguntas em aberto: 31 encontros, 19 percursos e 10 laboratórios, seis em 3D. Guia com pistas e caderno local, sem notas ou cadastro.",
+    "descricao_en": "From first numbers to open questions: 31 lessons, 19 paths and 10 laboratories, six in 3D. A local guide and notebook, without grades or registration.",
+    "publico": "Novo · Matemática no seu ritmo",
+    "url": "/math/",
+    "repo": "https://github.com/sidineyr/math",
+    "status": "novo",
+    "licenca_codigo": null,
+    "licenca_conteudo": null,
+    "atualizado_em": "2026-12-04",
+    "idiomas": [
+      "pt-BR",
+      "en",
+      "es"
+    ],
+    "acessibilidade_ok": null,
+    "usa_terceiros": [
+      "Hits",
+      "CounterAPI"
+    ],
+    "coleta_dados": "local",
+    "nota_pt": "Interface em português, inglês e espanhol; a sequência inicial está traduzida nos três idiomas. Aulas e laboratórios restantes estão em português.",
+    "cta_pt": "Explorar o Math!",
+    "links_extra": [
+      {
+        "url": "https://github.com/sidineyr/math",
+        "rotulo": "Código e documentação"
+      }
+    ]
+  },
+  {
     "id": "art",
     "nome": "ART · Percursos de aprendizagem em Artes",
     "area": "Artes",

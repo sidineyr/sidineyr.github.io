@@ -86,5 +86,12 @@
     "endpoint": "https://hits.sh/api/urns/sidineyr.github.io/art",
     "field": "total",
     "since": "2026-11-07"
+  },
+  "math": {
+    "label": "acessos",
+    "source": "https://hits.sh/sidineyr.github.io/math/",
+    "endpoint": "https://hits.sh/api/urns/sidineyr.github.io/math",
+    "field": "total",
+    "since": "2026-12-04"
   }
 }

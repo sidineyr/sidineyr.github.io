@@ -13,8 +13,8 @@ const required = [
   'usa_terceiros', 'coleta_dados'
 ];
 
-test('manifesto contém 14 projetos e campos definidos', () => {
-  assert.equal(projects.length, 14);
+test('manifesto contém 15 projetos e campos definidos', () => {
+  assert.equal(projects.length, 15);
   for (const project of projects) {
     for (const field of required) assert.ok(Object.hasOwn(project, field), `${project.id}: falta ${field}`);
   }
@@ -24,7 +24,7 @@ test('IDs são únicos e preservam os identificadores já usados pelos scripts',
   const ids = projects.map(({ id }) => id);
   assert.equal(new Set(ids).size, ids.length);
   assert.deepEqual(ids, [
-    'art', 'einstein', 'horizonte', 'quality-view', 'python-swirl', 'chemical', 'filosofia',
+    'math', 'art', 'einstein', 'horizonte', 'quality-view', 'python-swirl', 'chemical', 'filosofia',
     'biosfera', 'atlas', 'bb', 'contraprova', 'polliniza', 'universidade', 'callguid'
   ]);
 });
@@ -37,9 +37,9 @@ test('cada projeto possui uma URL HTTPS ou caminho local válido', () => {
 
 test('renderização mantém os ganchos usados pelos scripts do portfólio e escapa HTML', () => {
   const html = renderProjectCards(projects);
-  assert.equal((html.match(/data-project=/g) || []).length, 14);
-  assert.equal((html.match(/class="vote-total"/g) || []).length, 14);
-  assert.equal((html.match(/class="access-metric"/g) || []).length, 14);
+  assert.equal((html.match(/data-project=/g) || []).length, 15);
+  assert.equal((html.match(/class="vote-total"/g) || []).length, 15);
+  assert.equal((html.match(/class="access-metric"/g) || []).length, 15);
   assert.match(renderProjectCards([{ ...projects[0], nome: '<script>' }]), /&lt;script&gt;/);
 });
 

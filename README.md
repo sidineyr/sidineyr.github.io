@@ -37,3 +37,9 @@ Cards podem ser ordenados por acessos, atualização do código ou nome. A ordem
 Cada card consulta `project-updates.json`, com até cinco mensagens reais de commits e links para o histórico completo. Isso documenta alterações no código, sem afirmar que foram publicadas. Universidade filtra a pasta `universidade` do portal. `scripts/sync-updates.py` atualiza o snapshot no mesmo workflow de seis horas dos contadores, preservando dados e datas anteriores em falhas. Nenhuma credencial é enviada ao navegador.
 
 Quality View: em 06/11/2026, VisitorBadge retornou HTTP 403. Substituído por Hits com chave `sidineyr.github.io/qv`, sem importar ou estimar o histórico anterior. O projeto carrega o SVG; o portfólio lê somente a API de estatísticas.
+
+## Math! no portfólio — 04/12/2026
+
+O manifesto agora reúne 15 projetos, incluindo [Math!](https://sidineyr.github.io/math/) e um destaque na home. O contador original é instalado no próprio Math!, com a chave pública Hits `sidineyr.github.io/math` e início em 04/12/2026. Mede carregamentos do indicador, não visitantes únicos; visitas anteriores não foram estimadas. O indicador permanece fora da renderização de aulas e idiomas, evitando incrementos a cada interação.
+
+O portfólio lê o snapshot gerado a partir de `https://hits.sh/api/urns/sidineyr.github.io/math`, sem carregar o SVG. A consulta segue o workflow de seis horas já existente; em falhas, preserva a última leitura confirmada. O histórico é consultado no repositório `sidineyr/math`, separado deste portal. A política do Math! informa a conexão ao fornecedor, sem enviar anotações ou credenciais.

@@ -138,5 +138,16 @@
     "checkedAt": "2026-12-04T07:58:07+00:00",
     "attemptedAt": "2026-12-04T07:58:07+00:00",
     "status": "ok"
+  },
+  "math": {
+    "label": "acessos",
+    "source": "https://hits.sh/sidineyr.github.io/math/",
+    "endpoint": "https://hits.sh/api/urns/sidineyr.github.io/math",
+    "field": "total",
+    "since": "2026-12-04",
+    "value": 0,
+    "checkedAt": "2026-12-04T12:12:25+00:00",
+    "attemptedAt": "2026-12-04T12:12:25+00:00",
+    "status": "ok"
   }
 }
