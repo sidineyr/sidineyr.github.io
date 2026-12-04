@@ -264,6 +264,14 @@
     "fork": true
   },
   {
+    "id": "math",
+    "title": "math",
+    "repository": "https://github.com/sidineyr/math",
+    "branch": "main",
+    "description": "",
+    "fork": false
+  },
+  {
     "id": "my-first-blog",
     "title": "my-first-blog",
     "repository": "https://github.com/sidineyr/my-first-blog",
