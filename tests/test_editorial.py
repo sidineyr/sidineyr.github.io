@@ -19,6 +19,9 @@ class EditorialTests(unittest.TestCase):
             catalog = json.loads((source / 'catalog.json').read_text())
             catalog.append(dict(id='new-fork', title='New fork', repository='https://github.com/sidineyr/new-fork', description='<script>unsafe</script>', fork=True))
             (source / 'catalog.json').write_text(json.dumps(catalog))
+            overrides = json.loads((source / 'overrides.json').read_text())
+            overrides['new-fork'] = {'ocultar': True, 'motivo': 'Cópia sem contribuição própria'}
+            (source / 'overrides.json').write_text(json.dumps(overrides))
             evidence = root / 'cursos/new-fork/README.md'
             evidence.parent.mkdir(parents=True)
             evidence.write_text('Conteúdo existente')
@@ -34,6 +37,7 @@ class EditorialTests(unittest.TestCase):
             self.assertNotIn('data-course="new-fork"', alias)
             self.assertIn('data-notebook="new-fork"', alias)
             self.assertIn('Recuperar meu caderno anterior', alias)
+            self.assertNotIn('id="new-fork"', (root / 'cursos/arquivo/index.html').read_text())
             sitemap = (root / 'cursos/sitemap.xml').read_text()
             self.assertNotIn('new-fork', sitemap)
             ElementTree.fromstring(sitemap)

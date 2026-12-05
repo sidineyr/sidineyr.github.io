@@ -3,8 +3,8 @@
     "id": "math",
     "nome": "Math! · Uma pergunta, muitas descobertas",
     "area": "Matemática",
-    "descricao_pt": "Dos primeiros números às perguntas em aberto: 31 encontros, 19 percursos e 10 laboratórios, seis em 3D. Guia com pistas e caderno local, sem notas ou cadastro.",
-    "descricao_en": "From first numbers to open questions: 31 lessons, 19 paths and 10 laboratories, six in 3D. A local guide and notebook, without grades or registration.",
+    "descricao_pt": "31 encontros em 19 percursos, com 10 laboratórios, seis em 3D. Aprofundamento inicial em números, operações, frações e álgebra; introduções nas demais áreas.",
+    "descricao_en": "31 lessons across 19 paths and 10 labs, six in 3D. Initial depth in numbers, operations, fractions and algebra; introductions to the other areas.",
     "publico": "Novo · Matemática no seu ritmo",
     "url": "/math/",
     "repo": "https://github.com/sidineyr/math",
@@ -40,14 +40,16 @@
     "descricao_en": null,
     "publico": "Diferentes públicos · acesso online",
     "url": "/art/",
-    "repo": null,
+    "repo": "https://github.com/sidineyr/art",
     "status": "ativo",
     "licenca_codigo": null,
     "licenca_conteudo": null,
     "atualizado_em": null,
     "idiomas": [],
     "acessibilidade_ok": null,
-    "usa_terceiros": ["CounterAPI"],
+    "usa_terceiros": [
+      "CounterAPI"
+    ],
     "coleta_dados": null,
     "nota_pt": "Caderno privado na conta, participação opcional e mural com moderação antes da publicação."
   },
@@ -59,14 +61,16 @@
     "descricao_en": null,
     "publico": "Ensino Médio",
     "url": "/Einstein-Fisica/",
-    "repo": null,
+    "repo": "https://github.com/sidineyr/Einstein-Fisica",
     "status": "ativo",
     "licenca_codigo": null,
     "licenca_conteudo": null,
     "atualizado_em": null,
     "idiomas": [],
     "acessibilidade_ok": null,
-    "usa_terceiros": ["CounterAPI"],
+    "usa_terceiros": [
+      "CounterAPI"
+    ],
     "coleta_dados": null
   },
   {
@@ -77,14 +81,16 @@
     "descricao_en": null,
     "publico": "Seis idiomas",
     "url": "https://horizonte-vocacional.blubier.chatgpt.site/",
-    "repo": null,
+    "repo": "https://github.com/sidineyr/horizonte",
     "status": "ativo",
     "licenca_codigo": null,
     "licenca_conteudo": null,
     "atualizado_em": null,
     "idiomas": [],
     "acessibilidade_ok": null,
-    "usa_terceiros": ["CounterAPI"],
+    "usa_terceiros": [
+      "CounterAPI"
+    ],
     "coleta_dados": null
   },
   {
@@ -95,14 +101,16 @@
     "descricao_en": null,
     "publico": "Reflexão pessoal",
     "url": "/qv/",
-    "repo": null,
+    "repo": "https://github.com/sidineyr/qv",
     "status": "ativo",
     "licenca_codigo": null,
     "licenca_conteudo": null,
     "atualizado_em": null,
     "idiomas": [],
     "acessibilidade_ok": null,
-    "usa_terceiros": ["CounterAPI"],
+    "usa_terceiros": [
+      "CounterAPI"
+    ],
     "coleta_dados": "local"
   },
   {
@@ -111,16 +119,18 @@
     "area": "Python e estatística",
     "descricao_pt": "Dez módulos com conceitos, vídeos, notebooks, desafios e rubricas. Da primeira célula à entrega de uma análise de dados.",
     "descricao_en": null,
-    "publico": "Novo no portfólio",
+    "publico": "Iniciantes · notebooks e atividades",
     "url": "/python-swirl-statistics/",
-    "repo": null,
+    "repo": "https://github.com/sidineyr/python-swirl-statistics",
     "status": "novo",
     "licenca_codigo": null,
     "licenca_conteudo": null,
     "atualizado_em": null,
     "idiomas": [],
     "acessibilidade_ok": null,
-    "usa_terceiros": ["CounterAPI"],
+    "usa_terceiros": [
+      "CounterAPI"
+    ],
     "coleta_dados": null
   },
   {
@@ -131,14 +141,16 @@
     "descricao_en": null,
     "publico": "Ensino Médio",
     "url": "/Chemical/",
-    "repo": null,
+    "repo": "https://github.com/sidineyr/Chemical",
     "status": "ativo",
     "licenca_codigo": null,
     "licenca_conteudo": null,
     "atualizado_em": null,
     "idiomas": [],
     "acessibilidade_ok": null,
-    "usa_terceiros": ["CounterAPI"],
+    "usa_terceiros": [
+      "CounterAPI"
+    ],
     "coleta_dados": null
   },
   {
@@ -149,14 +161,16 @@
     "descricao_en": null,
     "publico": "Leitura orientada",
     "url": "/filosofia-aberta/",
-    "repo": null,
+    "repo": "https://github.com/sidineyr/filosofia-aberta",
     "status": "ativo",
     "licenca_codigo": null,
     "licenca_conteudo": null,
     "atualizado_em": null,
     "idiomas": [],
     "acessibilidade_ok": null,
-    "usa_terceiros": ["CounterAPI"],
+    "usa_terceiros": [
+      "CounterAPI"
+    ],
     "coleta_dados": null
   },
   {
@@ -167,14 +181,16 @@
     "descricao_en": null,
     "publico": "Aprendizagem visual",
     "url": "/biosfera/",
-    "repo": null,
+    "repo": "https://github.com/sidineyr/biosfera",
     "status": "ativo",
     "licenca_codigo": null,
     "licenca_conteudo": null,
     "atualizado_em": null,
     "idiomas": [],
     "acessibilidade_ok": null,
-    "usa_terceiros": ["CounterAPI"],
+    "usa_terceiros": [
+      "CounterAPI"
+    ],
     "coleta_dados": null
   },
   {
@@ -185,14 +201,16 @@
     "descricao_en": null,
     "publico": "Curso aberto",
     "url": "https://atlas-do-sagrado.blubier.chatgpt.site/",
-    "repo": null,
+    "repo": "https://github.com/sidineyr/atlas-do-sagrado",
     "status": "ativo",
     "licenca_codigo": null,
     "licenca_conteudo": null,
     "atualizado_em": null,
     "idiomas": [],
     "acessibilidade_ok": null,
-    "usa_terceiros": ["CounterAPI"],
+    "usa_terceiros": [
+      "CounterAPI"
+    ],
     "coleta_dados": null
   },
   {
@@ -203,14 +221,19 @@
     "descricao_en": null,
     "publico": "Novo no portfólio",
     "url": "/bb/",
-    "repo": null,
+    "repo": "https://github.com/sidineyr/bb",
     "status": "novo",
     "licenca_codigo": null,
     "licenca_conteudo": null,
     "atualizado_em": null,
-    "idiomas": ["pt-BR", "en"],
+    "idiomas": [
+      "pt-BR",
+      "en"
+    ],
     "acessibilidade_ok": null,
-    "usa_terceiros": ["CounterAPI"],
+    "usa_terceiros": [
+      "CounterAPI"
+    ],
     "coleta_dados": null
   },
   {
@@ -228,7 +251,9 @@
     "atualizado_em": null,
     "idiomas": [],
     "acessibilidade_ok": null,
-    "usa_terceiros": ["CounterAPI"],
+    "usa_terceiros": [
+      "CounterAPI"
+    ],
     "coleta_dados": null,
     "cta_pt": "Ver projeto e instruções"
   },
@@ -247,7 +272,9 @@
     "atualizado_em": null,
     "idiomas": [],
     "acessibilidade_ok": null,
-    "usa_terceiros": ["CounterAPI"],
+    "usa_terceiros": [
+      "CounterAPI"
+    ],
     "coleta_dados": null,
     "cta_pt": "Ver projeto e instruções"
   },
@@ -266,7 +293,9 @@
     "atualizado_em": null,
     "idiomas": [],
     "acessibilidade_ok": null,
-    "usa_terceiros": ["CounterAPI"],
+    "usa_terceiros": [
+      "CounterAPI"
+    ],
     "coleta_dados": null,
     "cta_pt": "Escolher um percurso"
   },
@@ -276,8 +305,8 @@
     "area": "Caligrafia",
     "descricao_pt": "Aprenda o movimento das letras cursivas e pratique no papel digital. Aplicativo Android gratuito, offline e sem anúncios, para crianças e adultos.",
     "descricao_en": null,
-    "publico": "Android 7.0 ou superior · APK gratuito",
-    "url": "https://github.com/sidineyr/callguid/raw/refs/heads/master/CallGuide.apk",
+    "publico": "Caligrafia · Android e desktop",
+    "url": "/callguide/",
     "repo": "https://github.com/sidineyr/callguid",
     "status": "ativo",
     "licenca_codigo": null,
@@ -285,11 +314,21 @@
     "atualizado_em": null,
     "idiomas": [],
     "acessibilidade_ok": null,
-    "usa_terceiros": ["CounterAPI"],
+    "usa_terceiros": [
+      "CounterAPI"
+    ],
     "coleta_dados": null,
-    "cta_pt": "Baixar para Android (APK)",
+    "cta_pt": "Conhecer o CallGuide",
     "links_extra": [
-      {"url": "https://github.com/sidineyr/callguid#baixar-e-instalar", "rotulo": "Como instalar"}
-    ]
+      {
+        "url": "https://github.com/sidineyr/callguid/releases",
+        "rotulo": "Downloads e versões"
+      },
+      {
+        "url": "https://github.com/sidineyr/callguid/blob/master/desktop/README.md",
+        "rotulo": "Versão desktop"
+      }
+    ],
+    "nota_pt": "APK e versões desktop disponíveis no GitHub. A publicação na Google Play aguarda autorização do Google."
   }
 ]

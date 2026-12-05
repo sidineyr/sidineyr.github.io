@@ -51,6 +51,7 @@ def shell(title, description, path, content, course='', canonical=None, archive=
 
 def build():
     repos = json.loads((ROOT / 'catalog.json').read_text(encoding='utf-8'))
+    overrides = json.loads((ROOT / 'overrides.json').read_text(encoding='utf-8'))
     lessons = json.loads((ROOT / 'lessons.json').read_text(encoding='utf-8'))
     assert len({r['id'] for r in repos}) == len(repos)
     assert len({r['id'] for r in lessons}) == len(lessons)
@@ -78,9 +79,12 @@ def build():
     archive_items = []
     for r in sorted(repos, key=lambda r: r['id'].casefold()):
         name = r['id']
+        settings = overrides.get(name, {})
+        hidden = bool(settings.get('ocultar', False))
         kind = 'Fork de projeto de terceiros; consulte a autoria e a licença no repositório.' if r.get('fork') else 'Repositório público do autor; disponibilidade e instruções no GitHub.'
-        description = r.get('description') or 'Sem descrição no inventário. Consulte o README antes de tentar executar.'
-        archive_items.append(f'<li id="{e(name, quote=True)}"><h2>{e(name)}</h2><p>{e(description)}</p><p>{kind}</p><a href="{e(r["repository"], quote=True)}">Consultar repositório {e(name)}</a></li>')
+        description = settings.get('descricao') or r.get('description') or 'Sem descrição no inventário. Consulte o README antes de tentar executar.'
+        if not hidden:
+            archive_items.append(f'<li id="{e(name, quote=True)}"><h2>{e(name)}</h2><p>{e(description)}</p><p>{kind}</p><a href="{e(r["repository"], quote=True)}">Consultar repositório {e(name)}</a></li>')
         if name not in curated:
             content = f'''<section class="hero"><p class="eyebrow">Arquivo de código</p><h1>{e(name)}</h1><p>{e(description)}</p><p>{kind}</p><p>Este endereço anteriormente apresentava uma introdução genérica. Ele foi substituído por esta referência: não há um curso específico publicado aqui.</p><p><a href="/cursos/arquivo/#{quote(name)}">Ver este projeto no arquivo de repositórios</a></p><p><a href="{e(r['repository'], quote=True)}">Abrir código e documentação no GitHub</a></p><p>Para uma atividade orientada, escolha uma das <a href="/cursos/">oficinas com conteúdo próprio</a>.</p></section>'''
             content += '''<details class="lesson"><summary>Recuperar meu caderno anterior</summary><p>Se você anotou algo na versão anterior deste endereço, pode recuperar ou exportar as notas neste mesmo navegador. A mudança de catálogo não apaga essas notas. Elas não são sincronizadas nem enviadas a um servidor.</p><label for="notes">Notas anteriores deste projeto</label><textarea id="notes" maxlength="20000"></textarea><div class="chips"><button id="export" type="button">Exportar minhas notas</button><button id="clear-notes" type="button">Apagar minhas notas</button></div><noscript><p>A recuperação do caderno local precisa de JavaScript.</p></noscript></details>'''
@@ -90,7 +94,7 @@ def build():
                 canonical=BASE + 'arquivo/', archive=True, notebook=name), encoding='utf-8')
     archive = OUT / 'arquivo'
     archive.mkdir(exist_ok=True)
-    archive_content = f'''<section class="hero"><p class="eyebrow">Inventário público</p><h1>Arquivo de código e experiências</h1><p>Este inventário reúne projetos próprios, exercícios e forks. A presença aqui não significa curso, manutenção ativa, autoria integral ou validação pedagógica. Para aprender com uma atividade orientada, abra as <a href="/cursos/">oficinas selecionadas</a>.</p><p>Forks preservam referências a trabalhos de terceiros. Verifique autoria, licença, requisitos e data da última atualização no repositório antes de reutilizar ou executar arquivos.</p></section><ul class="archive-list">{''.join(archive_items)}</ul>'''
+    archive_content = f'''<section class="hero"><p class="eyebrow">Seleção editorial · 05/12/2026</p><h1>Arquivo de código e experiências</h1><p>Esta seleção reúne materiais complementares e exercícios identificados como tais. Protótipos incompletos e cópias de terceiros sem contribuição própria relevante ficam fora da seleção. A presença aqui não significa curso, manutenção ativa ou validação pedagógica. Para uma atividade orientada, abra as <a href="/cursos/">oficinas selecionadas</a>; para conhecer meu trabalho, veja as <a href="/conteudo/">amostras de conteúdo educacional</a>.</p><p>Verifique autoria, licença, requisitos e data da última atualização antes de reutilizar ou executar arquivos. Rotas antigas e cadernos locais permanecem acessíveis.</p></section><ul class="archive-list">{''.join(archive_items)}</ul>'''
     (archive / 'index.html').write_text(shell('Arquivo de repositórios', 'Inventário de projetos próprios e forks, com autoria e limites identificados.', 'arquivo/', archive_content), encoding='utf-8')
     content = f'''<section class="hero"><p class="eyebrow">Oficinas livres · Sidiney Rodrigues</p><h1>Uma pergunta, uma experiência, um registro.</h1><p class="lead">Atividades completas para começar com os recursos que você já tem.</p><p>Escolha entre {len(lessons)} oficinas com objetivos, exemplos resolvidos e critérios para examinar seu resultado. Todo o texto fica disponível sem desbloqueios. São introduções para estudo autônomo; não substituem uma formação completa.</p><p>Os demais repositórios estão no <a href="/cursos/arquivo/">arquivo de código e experiências</a>, com os forks identificados. Atualizações do inventário não criam aulas automaticamente.</p></section><section aria-label="Oficinas"><label for="search">Encontre uma oficina</label><input id="search" type="search" placeholder="Busque por tema"><p id="results" role="status" aria-live="polite">{len(lessons)} oficinas disponíveis</p><div class="grid">{''.join(cards)}</div></section>'''
     (OUT / 'index.html').write_text(shell('Casa de Cursos', 'Oficinas gratuitas de física, estatística, educação digital e leitura filosófica, com atividades e exemplos próprios.', '', content), encoding='utf-8')

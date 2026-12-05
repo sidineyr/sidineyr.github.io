@@ -37,17 +37,26 @@ test('cada projeto possui uma URL HTTPS ou caminho local válido', () => {
 
 test('renderização mantém os ganchos usados pelos scripts do portfólio e escapa HTML', () => {
   const html = renderProjectCards(projects);
-  assert.equal((html.match(/data-project=/g) || []).length, 15);
-  assert.equal((html.match(/class="vote-total"/g) || []).length, 15);
-  assert.equal((html.match(/class="access-metric"/g) || []).length, 15);
+  assert.equal((html.match(/data-project=/g) || []).length, 13);
+  assert.equal((html.match(/class="vote-total"/g) || []).length, 13);
+  assert.equal((html.match(/class="access-metric"/g) || []).length, 13);
   assert.match(renderProjectCards([{ ...projects[0], nome: '<script>' }]), /&lt;script&gt;/);
 });
 
 test('cada card tem URL de navegação e texto essencial', () => {
   const html = renderProjectCards(projects);
-  for (const project of projects) {
+  for (const project of projects.filter(project => project.status !== 'em-desenvolvimento')) {
     assert.ok(html.includes(`data-project="${project.id}"`));
     assert.ok(html.includes(`href="${project.url}"`));
     assert.ok(html.includes(project.descricao_pt));
+  }
+});
+
+test('protótipos ficam fora da vitrine sem apagar suas referências do manifesto', () => {
+  const publicHtml = renderProjectCards(projects);
+  for (const id of ['polliniza', 'contraprova']) {
+    assert.ok(projects.some(project => project.id === id));
+    assert.ok(!publicHtml.includes('data-project="' + id + '"'));
+    assert.ok(renderProjectCards(projects, { includeDevelopment: true }).includes('data-project="' + id + '"'));
   }
 });

@@ -1,1 +1,186 @@
-{}
+{
+  "balanced-dashboard": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "Topotime": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "twitterexplode": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "project-open-data.github.io": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "machine-learning-coursera": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "linux": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "datasharing": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "Catch": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "ExData_Plotting1": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "opencog": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "DataScienceSpecialization.github.io": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "fullstack-course1-module2": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "ProgrammingAssignment2": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "GCompris-qt": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "GCompris": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "computer-science": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "swirl": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "serenata-de-amor": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "auto-sklearn": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "ieml": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "interactive-tutorials": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "nexmo-python": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "shiny": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "fio-de-ariadne": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "socios-brasil": {
+    "ocultar": true,
+    "motivo": "Fork de terceiros sem contribuição técnica própria comprovada nesta revisão."
+  },
+  "collective-intelligence-framework": {
+    "ocultar": true,
+    "motivo": "Importação histórica de terceiros; autoria própria não demonstrada."
+  },
+  "libieml": {
+    "ocultar": true,
+    "motivo": "Cópia de projeto externo; não apresentar como criação própria."
+  },
+  "my-first-blog": {
+    "ocultar": true,
+    "motivo": "Exercício histórico sem documentação de produto."
+  },
+  "donuts": {
+    "ocultar": true,
+    "motivo": "Rascunho sem aplicação implementada."
+  },
+  "LearningC": {
+    "ocultar": true,
+    "motivo": "Exercícios introdutórios preservados no GitHub."
+  },
+  "system-chess": {
+    "ocultar": true,
+    "motivo": "Sem implementação de jogo na árvore consultada."
+  },
+  "OEnigmadoReiArthur": {
+    "ocultar": true,
+    "motivo": "Arquivo contém apenas importação de Tkinter."
+  },
+  "LinkedinBot": {
+    "ocultar": true,
+    "motivo": "Experimento antigo de automação, sem fluxo atual validado."
+  },
+  "reimagined-happiness": {
+    "ocultar": true,
+    "motivo": "Sem implementação na árvore consultada."
+  },
+  "Rlearning": {
+    "ocultar": true,
+    "motivo": "Sem lições ou implementação na árvore consultada."
+  },
+  "CyberSecurity": {
+    "ocultar": true,
+    "motivo": "Questionário exploratório; não constitui curso ou pesquisa validada."
+  },
+  "EditAI": {
+    "ocultar": true,
+    "motivo": "Estúdio incompleto; funcionalidade disponível limitada ao worker documentado."
+  },
+  "Polliniza": {
+    "ocultar": true,
+    "motivo": "Integrações de produção dependem de configuração e validação."
+  },
+  "contraprova": {
+    "ocultar": true,
+    "motivo": "Pesquisa online depende de servidor e chave de API."
+  },
+  "qv": {
+    "descricao": "Questionário educativo de reflexão sobre bem-estar, com histórico local e CSV; sem diagnóstico."
+  },
+  "Chemical": {
+    "descricao": "Portal de Química para o Ensino Médio, com seis trilhas, simulações e avaliação formativa."
+  },
+  "bb": {
+    "descricao": "Introdução à internet e à IA com atividades de pesquisa, verificação e proteção de dados."
+  },
+  "biosfera": {
+    "descricao": "Exploração visual de Biologia, com modelos e referências para estudo."
+  },
+  "puzzless": {
+    "descricao": "Jogo web experimental de memória visual; duas rodadas e 30 segundos por rodada."
+  },
+  "IBM": {
+    "descricao": "Notebooks de estudo em ciência de dados, realizados em cursos IBM/Coursera."
+  },
+  "PythonProjects": {
+    "descricao": "Composição musical por regras em Python, seleção musical explicável e exercícios de programação."
+  },
+  "math": {
+    "descricao": "Matemática por investigação: encontros, laboratórios e leituras de fronteira. Escopo introdutório nas áreas avançadas."
+  },
+  "PortugueseGame": {
+    "ocultar": true,
+    "motivo": "Protótipo de alfabetização com falhas no estado da rodada e mensagens; fora da seleção até validação."
+  }
+}

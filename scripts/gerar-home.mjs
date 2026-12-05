@@ -52,9 +52,9 @@ function renderExtraLinks(links = []) {
   ).join('<br />');
 }
 
-export function renderProjectCards(projects) {
+export function renderProjectCards(projects, { includeDevelopment = false } = {}) {
   validateProjects(projects);
-  return projects.map((project) => {
+  return projects.filter(project => includeDevelopment || project.status !== 'em-desenvolvimento').map((project) => {
     const statusText = project.status === 'ativo'
       ? project.publico
       : `${project.publico}`;
