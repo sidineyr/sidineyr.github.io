@@ -2,8 +2,8 @@
   "math": {
     "repository": "sidineyr/math",
     "source": "https://github.com/sidineyr/math/commits",
-    "checkedAt": "2026-12-05T20:33:56+00:00",
-    "attemptedAt": "2026-12-05T20:33:56+00:00",
+    "checkedAt": "2026-12-06T07:39:43+00:00",
+    "attemptedAt": "2026-12-06T07:39:43+00:00",
     "items": [
       {
         "title": "Adiciona contador público de acessos com privacidade e integração ao portfólio",
@@ -35,8 +35,8 @@
   "art": {
     "repository": "sidineyr/art",
     "source": "https://github.com/sidineyr/art/commits",
-    "checkedAt": "2026-12-05T20:33:56+00:00",
-    "attemptedAt": "2026-12-05T20:33:56+00:00",
+    "checkedAt": "2026-12-06T07:39:43+00:00",
+    "attemptedAt": "2026-12-06T07:39:43+00:00",
     "items": [
       {
         "title": "Integra anúncio manual da Casa de Cursos somente no rodapé",
@@ -74,8 +74,8 @@
   "einstein": {
     "repository": "sidineyr/Einstein-Fisica",
     "source": "https://github.com/sidineyr/Einstein-Fisica/commits",
-    "checkedAt": "2026-12-05T07:53:33+00:00",
-    "attemptedAt": "2026-12-05T20:33:56+00:00",
+    "checkedAt": "2026-12-06T07:39:43+00:00",
+    "attemptedAt": "2026-12-06T07:39:43+00:00",
     "items": [
       {
         "title": "Atualização",
@@ -108,13 +108,13 @@
         "sha": "8fdeade1331603fc27f9932e23ba4fca758e55d6"
       }
     ],
-    "status": "stale"
+    "status": "ok"
   },
   "horizonte": {
     "repository": "sidineyr/horizonte",
     "source": "https://github.com/sidineyr/horizonte/commits",
-    "checkedAt": "2026-12-05T20:33:56+00:00",
-    "attemptedAt": "2026-12-05T20:33:56+00:00",
+    "checkedAt": "2026-12-06T07:39:43+00:00",
+    "attemptedAt": "2026-12-06T07:39:43+00:00",
     "items": [
       {
         "title": "Documenta percurso de aprendizagem inspirado no ART",
@@ -152,9 +152,15 @@
   "quality-view": {
     "repository": "sidineyr/qv",
     "source": "https://github.com/sidineyr/qv/commits",
-    "checkedAt": "2026-12-05T20:33:56+00:00",
-    "attemptedAt": "2026-12-05T20:33:56+00:00",
+    "checkedAt": "2026-12-06T07:39:43+00:00",
+    "attemptedAt": "2026-12-06T07:39:43+00:00",
     "items": [
+      {
+        "title": "Revisa apresentação, uso pedagógico e limites do projeto",
+        "date": "2026-12-05T23:40:14Z",
+        "url": "https://github.com/sidineyr/qv/commit/36c9f218f6bab709606f08a6cbc3f2a187474126",
+        "sha": "36c9f218f6bab709606f08a6cbc3f2a187474126"
+      },
       {
         "title": "Integra anúncio manual da Casa de Cursos somente no rodapé",
         "date": "2026-11-08T22:47:14Z",
@@ -178,12 +184,6 @@
         "date": "2026-11-08T00:17:38Z",
         "url": "https://github.com/sidineyr/qv/commit/f8f417b11159281238c4eb6a1599b0a5a1256939",
         "sha": "f8f417b11159281238c4eb6a1599b0a5a1256939"
-      },
-      {
-        "title": "Integra catálogo contextual e links oficiais de materiais",
-        "date": "2026-11-07T23:59:50Z",
-        "url": "https://github.com/sidineyr/qv/commit/40af0a772bd64b053e6a64ac0014faddc15ff8c0",
-        "sha": "40af0a772bd64b053e6a64ac0014faddc15ff8c0"
       }
     ],
     "status": "ok"
@@ -191,8 +191,8 @@
   "python-swirl": {
     "repository": "sidineyr/python-swirl-statistics",
     "source": "https://github.com/sidineyr/python-swirl-statistics/commits",
-    "checkedAt": "2026-12-05T20:33:56+00:00",
-    "attemptedAt": "2026-12-05T20:33:56+00:00",
+    "checkedAt": "2026-12-06T07:39:43+00:00",
+    "attemptedAt": "2026-12-06T07:39:43+00:00",
     "items": [
       {
         "title": "Remove aviso extenso de comissões das páginas e modelos",
@@ -230,8 +230,8 @@
   "chemical": {
     "repository": "sidineyr/Chemical",
     "source": "https://github.com/sidineyr/Chemical/commits",
-    "checkedAt": "2026-12-05T20:33:56+00:00",
-    "attemptedAt": "2026-12-05T20:33:56+00:00",
+    "checkedAt": "2026-12-06T07:39:43+00:00",
+    "attemptedAt": "2026-12-06T07:39:43+00:00",
     "items": [
       {
         "title": "Integra anúncio manual da Casa de Cursos somente no rodapé",
@@ -269,8 +269,8 @@
   "filosofia": {
     "repository": "sidineyr/filosofia-aberta",
     "source": "https://github.com/sidineyr/filosofia-aberta/commits",
-    "checkedAt": "2026-12-05T20:33:56+00:00",
-    "attemptedAt": "2026-12-05T20:33:56+00:00",
+    "checkedAt": "2026-12-06T07:39:43+00:00",
+    "attemptedAt": "2026-12-06T07:39:43+00:00",
     "items": [
       {
         "title": "Atualização",
@@ -308,8 +308,8 @@
   "biosfera": {
     "repository": "sidineyr/biosfera",
     "source": "https://github.com/sidineyr/biosfera/commits",
-    "checkedAt": "2026-12-05T20:33:56+00:00",
-    "attemptedAt": "2026-12-05T20:33:56+00:00",
+    "checkedAt": "2026-12-06T07:39:43+00:00",
+    "attemptedAt": "2026-12-06T07:39:43+00:00",
     "items": [
       {
         "title": "Integra anúncio manual da Casa de Cursos somente no rodapé",
@@ -347,8 +347,8 @@
   "atlas": {
     "repository": "sidineyr/atlas-do-sagrado",
     "source": "https://github.com/sidineyr/atlas-do-sagrado/commits",
-    "checkedAt": "2026-12-05T20:33:56+00:00",
-    "attemptedAt": "2026-12-05T20:33:56+00:00",
+    "checkedAt": "2026-12-06T07:39:43+00:00",
+    "attemptedAt": "2026-12-06T07:39:43+00:00",
     "items": [
       {
         "title": "Documenta percurso de aprendizagem inspirado no ART",
@@ -386,8 +386,8 @@
   "bb": {
     "repository": "sidineyr/bb",
     "source": "https://github.com/sidineyr/bb/commits",
-    "checkedAt": "2026-12-05T20:33:56+00:00",
-    "attemptedAt": "2026-12-05T20:33:56+00:00",
+    "checkedAt": "2026-12-06T07:39:43+00:00",
+    "attemptedAt": "2026-12-06T07:39:43+00:00",
     "items": [
       {
         "title": "Integra anúncio manual da Casa de Cursos somente no rodapé",
@@ -425,8 +425,8 @@
   "contraprova": {
     "repository": "sidineyr/contraprova",
     "source": "https://github.com/sidineyr/contraprova/commits",
-    "checkedAt": "2026-12-05T20:33:56+00:00",
-    "attemptedAt": "2026-12-05T20:33:56+00:00",
+    "checkedAt": "2026-12-06T07:39:43+00:00",
+    "attemptedAt": "2026-12-06T07:39:43+00:00",
     "items": [
       {
         "title": "Fixa runner do teste de navegador em Ubuntu compatível com Playwright",
@@ -464,8 +464,8 @@
   "polliniza": {
     "repository": "sidineyr/Polliniza",
     "source": "https://github.com/sidineyr/Polliniza/commits",
-    "checkedAt": "2026-12-05T20:33:56+00:00",
-    "attemptedAt": "2026-12-05T20:33:56+00:00",
+    "checkedAt": "2026-12-06T07:39:43+00:00",
+    "attemptedAt": "2026-12-06T07:39:43+00:00",
     "items": [
       {
         "title": "Integra anúncio manual da Casa de Cursos somente no rodapé",
@@ -503,8 +503,8 @@
   "universidade": {
     "repository": "sidineyr/sidineyr.github.io",
     "source": "https://github.com/sidineyr/sidineyr.github.io/commits/main/universidade",
-    "checkedAt": "2026-12-05T20:33:56+00:00",
-    "attemptedAt": "2026-12-05T20:33:56+00:00",
+    "checkedAt": "2026-12-06T07:39:43+00:00",
+    "attemptedAt": "2026-12-06T07:39:43+00:00",
     "items": [
       {
         "title": "Prepara portfólio para revisão do AdSense e substitui cursos genéricos",
@@ -542,9 +542,15 @@
   "callguid": {
     "repository": "sidineyr/callguid",
     "source": "https://github.com/sidineyr/callguid/commits",
-    "checkedAt": "2026-12-05T20:33:56+00:00",
-    "attemptedAt": "2026-12-05T20:33:56+00:00",
+    "checkedAt": "2026-12-06T07:39:43+00:00",
+    "attemptedAt": "2026-12-06T07:39:43+00:00",
     "items": [
+      {
+        "title": "Esclarece distribuição pelo GitHub e espera pela autorização do Google",
+        "date": "2026-12-05T23:41:26Z",
+        "url": "https://github.com/sidineyr/callguid/commit/1bb7e6968998c9e3736859f823838770cfb935e7",
+        "sha": "1bb7e6968998c9e3736859f823838770cfb935e7"
+      },
       {
         "title": "Integra percurso inicial da Casa de Cursos ao projeto",
         "date": "2026-11-08T16:58:59Z",
@@ -568,12 +574,6 @@
         "date": "2026-11-06T17:03:42Z",
         "url": "https://github.com/sidineyr/callguid/commit/f386516a2b9a8d599b296a6137405c6f6871fa75",
         "sha": "f386516a2b9a8d599b296a6137405c6f6871fa75"
-      },
-      {
-        "title": "Record desktop smoke failures before checking the native process exit",
-        "date": "2026-11-06T17:01:22Z",
-        "url": "https://github.com/sidineyr/callguid/commit/92be37372ae0da026aedf0eee1df36b44a6e89a8",
-        "sha": "92be37372ae0da026aedf0eee1df36b44a6e89a8"
       }
     ],
     "status": "ok"
