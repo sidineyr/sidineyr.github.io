@@ -4,7 +4,7 @@
     "title": "art",
     "repository": "https://github.com/sidineyr/art",
     "branch": "main",
-    "description": "Percursos formativos em Artes Visuais, Música, Dança e Teatro, com referência na BNCC, tutoria interativa e atividades de apreciação, experimentação e criação. Recursos verificados de museus e instituições públicas, com créditos às fontes, acessibilidade e links externos em nova aba.",
+    "description": "ART — 30 encontros e cinco ateliês para observar, apreciar e criar em Artes. Percursos com referência na BNCC, acervos identificados, participação opcional e mural moderado.",
     "fork": false
   },
   {
@@ -36,7 +36,7 @@
     "title": "bb",
     "repository": "https://github.com/sidineyr/bb",
     "branch": "main",
-    "description": "a baby project",
+    "description": "Bê-á-Bá da Internet e da IA: percurso gratuito de alfabetização digital, com seis etapas, laboratório de mensagens e atividades de pesquisa, verificação e proteção de dados. Português e inglês.",
     "fork": false
   },
   {
@@ -44,7 +44,7 @@
     "title": "biosfera",
     "repository": "https://github.com/sidineyr/biosfera",
     "branch": "main",
-    "description": "",
+    "description": "Experiência educacional de Biologia por observação e exploração: germinação, célula, relações ecológicas e modelos anatômicos 3D, com fontes e alternativas de acesso.",
     "fork": false
   },
   {
@@ -68,7 +68,7 @@
     "title": "Chemical",
     "repository": "https://github.com/sidineyr/Chemical",
     "branch": "main",
-    "description": "Learn Chemical With Python",
+    "description": "Portal aberto de Química para o Ensino Médio: seis trilhas, simulações, jogos, exercícios e avaliação formativa, com fontes e limites dos modelos.",
     "fork": false
   },
   {
@@ -140,7 +140,7 @@
     "title": "Einstein-Fisica",
     "repository": "https://github.com/sidineyr/Einstein-Fisica",
     "branch": "main",
-    "description": "Estúdio aberto de investigação em Física para o Ensino Médio, alinhado à BNCC, com laboratórios digitais e fontes oficiais.",
+    "description": "Física para o Ensino Médio: 12 missões investigativas, bancada de forças, medições, gráficos e materiais para professores. BNCC como referência pedagógica, com fontes e limites dos modelos.",
     "fork": false
   },
   {
@@ -268,7 +268,7 @@
     "title": "math",
     "repository": "https://github.com/sidineyr/math",
     "branch": "main",
-    "description": "",
+    "description": "Site educacional de matemática com encontros guiados e laboratórios 2D/3D. Aprendizagem sem notas; áreas avançadas introdutórias. Interface PT/EN/ES, aulas principalmente em português.",
     "fork": false
   },
   {
@@ -356,7 +356,7 @@
     "title": "PythonProjects",
     "repository": "https://github.com/sidineyr/PythonProjects",
     "branch": "master",
-    "description": "projetos",
+    "description": "Composição musical por regras em Python, MIDI/WAV e seleção explicável de faixas. Inclui exercícios e materiais de aprendizagem; desenvolvimento assistido por IA. Consulte o escopo de cada subprojeto.",
     "fork": false
   },
   {
@@ -364,7 +364,7 @@
     "title": "qv",
     "repository": "https://github.com/sidineyr/qv",
     "branch": "main",
-    "description": "Quality View",
+    "description": "Questionário educativo de reflexão sobre bem-estar: 24 perguntas, seis dimensões, histórico local e exportação CSV. Sem diagnóstico clínico.",
     "fork": false
   },
   {
