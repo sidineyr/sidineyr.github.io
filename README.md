@@ -1,10 +1,18 @@
 # Projetos de Sidiney Rodrigues
 
+## Portfólio profissional — 14/12/2026
+
+A página inicial apresenta uma atividade de estatística com dados fictícios da oficina Python Swirl. Quatro trajetos duram dez minutos. Ao variar o quinto de 10 a 90 minutos, a média varia de 10 a 26 minutos e a mediana permanece em 10. A atividade funciona no navegador sem enviar respostas.
+
+A busca ignora acentos e combina palavras. Ela filtra os cartões já presentes na página sem consultar os contadores. O contato profissional fica separado das solicitações públicas de correção.
+
+Ao mudar a seleção, confira se os nomes, os destinos e a quantidade dos cartões coincidem com o ItemList no JSON-LD. Atualize as datas das páginas modificadas no sitemap e confira as três versões de /conteudo/.
+
 ## Curadoria de conteúdo — 05/12/2026
 
 O portfólio apresenta Sidiney como pedagogo, criador e curador de conteúdo educacional, com design instrucional, EdTech e dados. A página [Amostras de trabalho](https://sidineyr.github.io/conteudo/) reúne seis projetos em português, inglês e espanhol, com público, objetivos, atividades, fontes, decisões pedagógicas e limites.
 
-O manifesto preserva os 15 identificadores e suas métricas; a vitrine mostra 13 projetos disponíveis. Polliniza e Contraprova permanecem registrados como desenvolvimento, fora da seleção pública da home. Em particular, o CallGuide é mantido em destaque: há arquivos no GitHub, enquanto a publicação na Google Play aguarda autorização do Google.
+O manifesto preserva os 15 identificadores e suas métricas; a vitrine mostra 13 projetos disponíveis. Polliniza e Contraprova permanecem registrados como desenvolvimento, fora da seleção pública da home. Em particular, o CallGuide é mantido em destaque: há arquivos no GitHub, e o app está em teste interno na Google Play.
 
 A seleção do arquivo usa o arquivo casa-source/overrides.json, que não é substituído pela atualização de metadados do GitHub. Quarenta referências ficam fora da listagem: 25 forks e 15 experimentos, cópias ou projetos sem um fluxo de uso publicado. As rotas antigas e os cadernos locais são preservados. Ocultar da seleção não altera a visibilidade do repositório, não o exclui e não interrompe seus workflows.
 
