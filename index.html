@@ -12,7 +12,7 @@
     <meta name="google-adsense-account" content="ca-pub-4924241177850142" />
     <meta name="keywords" content="projetos educacionais gratuitos, tecnologia educacional, Física, Química, Biologia, Filosofia, Artes, Música, Dança, Teatro, free educational resources, educational technology, interactive learning, open education" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-    <meta name="theme-color" content="#071426" />
+    <meta name="theme-color" content="#100923" />
     <link rel="canonical" href="https://sidineyr.github.io/" />
     <link rel="sitemap" type="application/xml" href="https://sidineyr.github.io/sitemap.xml" />
     <meta property="og:title" content="Sidiney Rodrigues | Educação, tecnologia e análise de dados" />
@@ -308,6 +308,41 @@
       .participation{margin:.5rem 0 1.5rem;padding:.75rem 0;border:none}.metric-info summary,.participation summary{padding:.4rem 0}
       .card,.radio,.radio-controls,select,.cover>*{min-width:0}.radio-controls{grid-template-columns:minmax(0,1fr)}.project-link{margin-right:.6rem}
       @media(max-width:820px){.cover,.paths{grid-template-columns:1fr}.cover{padding:.65rem 0}.cover h1{font-size:clamp(2.6rem,12vw,4.8rem)}header nav strong{width:100%}header nav.editorial-nav{gap:.85rem}.lab small{margin:0 .35rem}.actions{gap:1rem}.paths a{padding:1rem}}
+      /* Aurora: cores intensas nas bordas, superfícies escuras para leitura. */
+      :root{--mint:#77ffdb;--pink:#ff95e3;--lime:#d9ff67;--night:#100923;--paper:#fff8ff;--panel:#21143e}
+      body{background:radial-gradient(ellipse 60% 36rem at 83% 1%,#461660,transparent),radial-gradient(ellipse 60% 39rem at 0 0,#172653,transparent),var(--night);color:var(--paper)}
+      main{padding-bottom:7rem}header nav.editorial-nav{border-color:#9778ce}
+      header nav strong,.eyebrow,.lab .eyebrow,.project-link,summary,#order-status{color:var(--mint)}
+      .intro,.langs,.card p,.participation p,.lab p:not(.eyebrow),#metrics-note,.updated,.status,.vote-total{color:#e6def7}
+      h1{max-width:none;line-height:1.02;font-size:clamp(2.35rem,7.45vw,6rem)}
+      h1 span{display:block;color:#ffa6e7}
+      .actions .primary,.lab>a,.card-bottom>.project-link:first-of-type{display:inline-flex;align-items:center;gap:.45rem;background:var(--lime);color:#160b2a;font-weight:800;padding:.8rem 1rem;border-radius:24px;text-decoration:none;box-shadow:0 4px 0 #785cb5}
+      .lab>a{font-size:.95rem;background:var(--mint)}.lab small{margin-top:.75rem}
+      .lab{background:linear-gradient(#1b1037,#1b1037) padding-box,linear-gradient(130deg,#55ffdf,#ac85ff,#ff7eda,#ffdc51) border-box;border:3px solid transparent;box-shadow:0 12px 55px #b734ff30}
+      .lab b,.lab strong{color:#affff0}.plot i{background:linear-gradient(#ff98ef,#b286ff)}.plot div:last-child i{background:linear-gradient(#deff63,#4cfee2)}
+      .lab input{accent-color:var(--lime)}
+      .paths a,.card{background:var(--panel);color:#f5efff;--tone:var(--mint);border-color:#755c97;border-top:4px solid var(--tone)}
+      .paths a:nth-child(2),.card:nth-child(3n+2){--tone:var(--pink)}
+      .paths a:last-child,.card:nth-child(3n){--tone:var(--lime)}
+      .paths a span,.card .tag{color:var(--tone)}.paths a strong{text-decoration:none}
+      .paths a:after{content:"Ver atividade  →";display:block;margin-top:14px;color:var(--tone);font-weight:750}
+      .card-bottom>.project-link:first-of-type{background:var(--tone);margin-bottom:.75rem}
+      .card:hover,.paths a:hover,.card:focus-within,.paths a:focus-visible{background:#302050;border-color:var(--tone);box-shadow:0 8px 26px #06011180}
+      .card-bottom>.project-link:first-of-type:hover,.actions .primary:hover,.lab>a:hover{background:white;color:#170b2c}
+      .sr-tip,.fx{display:flex;gap:8px;align-items:center;color:white;background:#2d1d50;border:1px solid #b7a1ed;border-radius:28px;padding:6px 13px;min-height:44px;cursor:pointer;font:600 .94rem system-ui}
+      .sr-tip{margin:.6rem 0;padding-left:5px}.sr-tip:before{content:"";width:34px;height:34px;background:url('/assets/tutor/poses.webp') 100% 0/200% 200%;border-radius:50%}
+      .sr-tip:hover,.fx:hover{background:#673592}.fx[hidden]{display:none}
+      .wave{width:100%;height:clamp(52px,6.8vw,88px);display:block;overflow:visible;margin:12px 0 6px}
+      .wave path{transform-box:fill-box;transform-origin:center;animation:ripple 6s ease-in-out infinite alternate}
+      .wave path:nth-child(2n){animation-delay:-2s}.wave path:nth-child(3n){animation-delay:-4s}
+      @keyframes ripple{from{transform:scaleY(.68) translateY(-4px)}to{transform:scaleY(1.06) translateY(4px)}}
+      :root[data-still] .wave path{animation-play-state:paused}
+      :root[data-still] .card,:root[data-still] .paths a{transition:none;transform:none}
+      @media(prefers-reduced-motion:no-preference){.paths a,.actions .primary,.lab>a,.card-bottom>.project-link:first-of-type{transition:transform .18s ease,background-color .18s ease}.paths a:hover,.actions .primary:hover,.lab>a:hover,.card-bottom>.project-link:first-of-type:hover{transform:translateY(-3px)}}
+      @media(prefers-reduced-motion:reduce){.wave path{animation:none}.fx{display:none}}
+      :root[data-still] .primary,:root[data-still] .lab>a,:root[data-still] .card-bottom>.project-link{transition:none;transform:none}
+      @media(max-width:820px){h1{font-size:clamp(2.25rem,12vw,4.6rem)}.wave{height:48px}.fx{font-size:.84rem}.actions .primary{padding:.75rem .85rem}}
+      :focus-visible{outline:3px solid #ffed78!important;outline-offset:4px}
     </style>
   <script defer src="/assets/google-footer-ad.js"></script></head>
   <body>
@@ -334,12 +369,12 @@
     <main id="conteudo">
 
       <header>
-        <nav class="editorial-nav" aria-label="Navegação principal"><strong>Portfólio educacional</strong><a href="#catalogo">Projetos</a><a href="/cursos/">Oficinas</a><a href="/sobre/">Sobre</a><a href="/contato/">Contato</a><span id="google_translate_element"></span></nav>
+        <nav class="editorial-nav" aria-label="Navegação principal"><strong>Portfólio educacional</strong><a href="#catalogo">Projetos</a><a href="/cursos/">Oficinas</a><a href="/sobre/">Sobre</a><a href="/contato/">Contato</a><button class="fx" hidden type="button">Pausar ondas</button><span id="google_translate_element"></span></nav>
         <div class="cover">
           <div><p class="eyebrow">Pedagogia · EdTech · Dados</p>
-            <h1 tabindex="-1" id="portfolio-title">Sidiney Rodrigues</h1>
+            <h1 tabindex="-1" id="portfolio-title">Sidiney <span>Rodrigues</span></h1><svg class="wave" aria-hidden="true" viewBox="0 0 550 84" preserveAspectRatio="none"><defs><linearGradient id="onda"><stop stop-color="#68ffe4"/><stop offset=".35" stop-color="#b294ff"/><stop offset=".7" stop-color="#ff82cf"/><stop offset="1" stop-color="#ebff66"/></linearGradient></defs><g fill="none" stroke="url(#onda)" stroke-width="2.4" stroke-linecap="round"><path d="M4 35.0 C84 -27 98 118 176 35 S263 -22 334 43 S462 122 544 34.0"/><path d="M4 36.8 C84 -18 98 109 176 36 S263 -10 334 42 S462 110 544 35.5"/><path d="M4 38.6 C84 -9 98 100 176 37 S263 2 334 41 S462 98 544 37.0"/><path d="M4 40.4 C84 0 98 91 176 38 S263 14 334 40 S462 86 544 38.5"/><path d="M4 42.2 C84 9 98 82 176 39 S263 26 334 39 S462 74 544 40.0"/><path d="M4 44.0 C84 18 98 73 176 40 S263 38 334 38 S462 62 544 41.5"/><path d="M4 45.8 C84 27 98 64 176 41 S263 50 334 37 S462 50 544 43.0"/><path d="M4 47.6 C84 36 98 55 176 42 S263 62 334 36 S462 38 544 44.5"/><path d="M4 49.4 C84 45 98 46 176 43 S263 74 334 35 S462 26 544 46.0"/><path d="M4 51.2 C84 54 98 37 176 44 S263 86 334 34 S462 14 544 47.5"/><path d="M4 53.0 C84 63 98 28 176 45 S263 98 334 33 S462 2 544 49.0"/></g></svg>
             <p class="intro">Sou pedagogo e desenvolvo aplicativos e atividades para a sala de aula. Ensino estatística com Python, crio simulações de física e desenho modelos de escrita cursiva.</p>
-            <div class="actions"><a class="primary" href="/conteudo/">Ver seis amostras de trabalho</a><a href="https://www.linkedin.com/in/sidineyrodrigues/">LinkedIn ↗</a><a href="https://github.com/sidineyr">GitHub ↗</a></div>
+            <div class="actions"><a class="primary" href="/conteudo/">Explorar seis amostras →</a><a href="https://www.linkedin.com/in/sidineyrodrigues/">LinkedIn ↗</a><a href="https://github.com/sidineyr">GitHub ↗</a></div>
             <p class="langs">Amostras em português · <a lang="en" href="/conteudo/#en">English</a> · <a lang="es" href="/conteudo/#es">Español</a></p>
           </div>
           <section class="lab" aria-labelledby="lab-title">
@@ -508,6 +543,12 @@
     document.querySelector('.participation').open = true;
     document.querySelector('#load-interest').focus();
   }));
+  const motionButton = document.querySelector('.fx');
+  motionButton.hidden = false;
+  motionButton.onclick = () => {
+    const paused = document.documentElement.toggleAttribute('data-still');
+    motionButton.textContent = paused ? 'Animar ondas' : 'Pausar ondas';
+  };
   const slider = document.querySelector('#minutes');
   const bar = document.querySelector('.plot div:last-child');
   function draw() {
@@ -547,5 +588,6 @@
     <script src="/project-votes.js" defer></script>
     <script src="/language-toggle.js"></script>
   <p style="max-width:70rem;margin:16px auto;padding:8px 16px;font-size:12px;line-height:1.6;text-align:center"><a href="https://pequenoprincipe.org.br/doadores/apoie-o-pequeno-principe/" target="_blank" rel="noopener noreferrer">Se desejar, doe diretamente ao Hospital Pequeno Príncipe.</a> Iniciativa independente, sem vínculo institucional com o hospital e sem intermediação de doações.</p>
-</body>
+<script defer src="/assets/tutor/guia-v1.js" data-guia="inicio"></script>
+  </body>
 </html>
