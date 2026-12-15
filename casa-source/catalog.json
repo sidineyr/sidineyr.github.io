@@ -52,7 +52,7 @@
     "title": "callguid",
     "repository": "https://github.com/sidineyr/callguid",
     "branch": "master",
-    "description": "CallGuide: aplicativo Android gratuito e offline para praticar caligrafia, letras e palavras, com orientações pedagógicas. Sem cadastro ou anúncios. Código aberto sob licença MIT.",
+    "description": "Letra Perfeita · CallGuide — aplicativo Android para praticar caligrafia e traços offline. APK 2.1 no GitHub. Versão 2.3.1 em teste interno no Google Play.",
     "fork": false
   },
   {
@@ -132,7 +132,7 @@
     "title": "EditAI",
     "repository": "https://github.com/sidineyr/EditAI",
     "branch": "main",
-    "description": "",
+    "description": "EditAI — protótipo de editor local para criação e edição de mídia. Projeto em desenvolvimento.",
     "fork": false
   },
   {
@@ -308,7 +308,7 @@
     "title": "Polliniza",
     "repository": "https://github.com/sidineyr/Polliniza",
     "branch": "main",
-    "description": "",
+    "description": "Polliniza — ferramenta para criar enquetes e revisar os dados coletados em atividades educacionais.",
     "fork": false
   },
   {
