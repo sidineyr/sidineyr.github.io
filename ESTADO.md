@@ -6,19 +6,19 @@ Manter o portfólio atualizado com projetos autorais.
 
 ## Feito
 
-O README registra a curadoria de 05/12/2026.
+Inventário de 63 repositórios e comparação com 11 links internos da classe project-link. Math está presente na página inicial.
 
 ## Pendente
 
-Conferir o relatório dos 63 repositórios e a visibilidade dos forks.
+Confirmar a origem dos projetos antes de classificar forks.
 
 ## Bloqueado
 
-Nenhum bloqueio confirmado para a revisão.
+O inventário consultado não informa o atributo fork.
 
 ## Próximo passo
 
-Comparar os cartões públicos com os projetos autorais sem arquivar repositórios.
+Revisar somente divergências confirmadas. Nenhum repositório foi arquivado.
 
 ## Links
 
