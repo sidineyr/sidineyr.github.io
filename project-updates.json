@@ -2,9 +2,15 @@
   "math": {
     "repository": "sidineyr/math",
     "source": "https://github.com/sidineyr/math/commits",
-    "checkedAt": "2026-12-15T13:59:21+00:00",
-    "attemptedAt": "2026-12-15T13:59:21+00:00",
+    "checkedAt": "2026-12-15T23:30:25+00:00",
+    "attemptedAt": "2026-12-15T23:30:25+00:00",
     "items": [
+      {
+        "title": "docs: orientar a primeira atividade e indicar o estágio de math",
+        "date": "2026-12-15T23:23:35Z",
+        "url": "https://github.com/sidineyr/math/commit/583b29a381331396bd004777097333ad7dc2dc66",
+        "sha": "583b29a381331396bd004777097333ad7dc2dc66"
+      },
       {
         "title": "Adiciona guia ilustrado com três passos específicos para a atividade",
         "date": "2026-12-15T01:20:29Z",
@@ -28,12 +34,6 @@
         "date": "2026-12-04T03:30:19Z",
         "url": "https://github.com/sidineyr/math/commit/adaec8fcd3c6e2306e0044c46bc5679f52b96b97",
         "sha": "adaec8fcd3c6e2306e0044c46bc5679f52b96b97"
-      },
-      {
-        "title": "Initialize Math! educational learning project",
-        "date": "2026-12-04T03:21:37Z",
-        "url": "https://github.com/sidineyr/math/commit/ff5a584e53cb9261ced28b2af24f73978e05edd3",
-        "sha": "ff5a584e53cb9261ced28b2af24f73978e05edd3"
       }
     ],
     "status": "ok"
@@ -41,9 +41,15 @@
   "art": {
     "repository": "sidineyr/art",
     "source": "https://github.com/sidineyr/art/commits",
-    "checkedAt": "2026-12-15T13:59:21+00:00",
-    "attemptedAt": "2026-12-15T13:59:21+00:00",
+    "checkedAt": "2026-12-15T23:30:25+00:00",
+    "attemptedAt": "2026-12-15T23:30:25+00:00",
     "items": [
+      {
+        "title": "docs: orientar a primeira atividade e indicar o estágio de art",
+        "date": "2026-12-15T23:23:38Z",
+        "url": "https://github.com/sidineyr/art/commit/04c5de0a492aced5dc0dbd5f993ed82194459027",
+        "sha": "04c5de0a492aced5dc0dbd5f993ed82194459027"
+      },
       {
         "title": "Carrega o guia após a abertura e identifica a versão para evitar cache antigo",
         "date": "2026-12-15T01:27:54Z",
@@ -67,12 +73,6 @@
         "date": "2026-11-08T22:46:52Z",
         "url": "https://github.com/sidineyr/art/commit/9aaf1965e31327d3f9b2081a63ee4b43cce65788",
         "sha": "9aaf1965e31327d3f9b2081a63ee4b43cce65788"
-      },
-      {
-        "title": "Integra entrada para o percurso de aprendizagem da Casa de Cursos",
-        "date": "2026-11-08T16:59:39Z",
-        "url": "https://github.com/sidineyr/art/commit/0a64aa052baf4226f614b498514a78f583ff6bbb",
-        "sha": "0a64aa052baf4226f614b498514a78f583ff6bbb"
       }
     ],
     "status": "ok"
@@ -80,9 +80,15 @@
   "einstein": {
     "repository": "sidineyr/Einstein-Fisica",
     "source": "https://github.com/sidineyr/Einstein-Fisica/commits",
-    "checkedAt": "2026-12-15T13:59:21+00:00",
-    "attemptedAt": "2026-12-15T13:59:21+00:00",
+    "checkedAt": "2026-12-15T23:30:25+00:00",
+    "attemptedAt": "2026-12-15T23:30:25+00:00",
     "items": [
+      {
+        "title": "docs: orientar a primeira atividade e indicar o estágio de Einstein-Fisica",
+        "date": "2026-12-15T23:23:16Z",
+        "url": "https://github.com/sidineyr/Einstein-Fisica/commit/deb4c19acc4da7a7d9795c40c7f24239dd139ec5",
+        "sha": "deb4c19acc4da7a7d9795c40c7f24239dd139ec5"
+      },
       {
         "title": "Adiciona guia ilustrado com três passos específicos para a atividade",
         "date": "2026-12-15T01:20:30Z",
@@ -106,12 +112,6 @@
         "date": "2026-11-08T16:59:10Z",
         "url": "https://github.com/sidineyr/Einstein-Fisica/commit/410d210ac0ec1778ba6d32db8c7f8ba632d514f0",
         "sha": "410d210ac0ec1778ba6d32db8c7f8ba632d514f0"
-      },
-      {
-        "title": "Atualiza guia com 24 produtos conferidos e prioridades de uso",
-        "date": "2026-11-08T00:17:45Z",
-        "url": "https://github.com/sidineyr/Einstein-Fisica/commit/d7fcdc1ba50ee61bda4161606acbab38a1312c26",
-        "sha": "d7fcdc1ba50ee61bda4161606acbab38a1312c26"
       }
     ],
     "status": "ok"
@@ -119,8 +119,8 @@
   "horizonte": {
     "repository": "sidineyr/horizonte",
     "source": "https://github.com/sidineyr/horizonte/commits",
-    "checkedAt": "2026-12-15T13:59:21+00:00",
-    "attemptedAt": "2026-12-15T13:59:21+00:00",
+    "checkedAt": "2026-12-15T23:30:25+00:00",
+    "attemptedAt": "2026-12-15T23:30:25+00:00",
     "items": [
       {
         "title": "Documenta percurso de aprendizagem inspirado no ART",
@@ -158,9 +158,15 @@
   "quality-view": {
     "repository": "sidineyr/qv",
     "source": "https://github.com/sidineyr/qv/commits",
-    "checkedAt": "2026-12-15T13:59:21+00:00",
-    "attemptedAt": "2026-12-15T13:59:21+00:00",
+    "checkedAt": "2026-12-15T23:30:25+00:00",
+    "attemptedAt": "2026-12-15T23:30:25+00:00",
     "items": [
+      {
+        "title": "docs: orientar a primeira atividade e indicar o estágio de qv",
+        "date": "2026-12-15T23:23:15Z",
+        "url": "https://github.com/sidineyr/qv/commit/3c3925b3d7e39df20f54bde29a0aa6d270c6a6c3",
+        "sha": "3c3925b3d7e39df20f54bde29a0aa6d270c6a6c3"
+      },
       {
         "title": "Adiciona guia ilustrado com três passos específicos para a atividade",
         "date": "2026-12-15T01:20:33Z",
@@ -184,12 +190,6 @@
         "date": "2026-12-05T23:40:14Z",
         "url": "https://github.com/sidineyr/qv/commit/36c9f218f6bab709606f08a6cbc3f2a187474126",
         "sha": "36c9f218f6bab709606f08a6cbc3f2a187474126"
-      },
-      {
-        "title": "Integra anúncio manual da Casa de Cursos somente no rodapé",
-        "date": "2026-11-08T22:47:14Z",
-        "url": "https://github.com/sidineyr/qv/commit/f1171a3ecca3b1770bd45884e50e566211a00cc8",
-        "sha": "f1171a3ecca3b1770bd45884e50e566211a00cc8"
       }
     ],
     "status": "ok"
@@ -197,9 +197,21 @@
   "python-swirl": {
     "repository": "sidineyr/python-swirl-statistics",
     "source": "https://github.com/sidineyr/python-swirl-statistics/commits",
-    "checkedAt": "2026-12-15T13:59:21+00:00",
-    "attemptedAt": "2026-12-15T13:59:21+00:00",
+    "checkedAt": "2026-12-15T23:30:25+00:00",
+    "attemptedAt": "2026-12-15T23:30:25+00:00",
     "items": [
+      {
+        "title": "Preservar o tutor ao gerar a página inicial do curso (#4)",
+        "date": "2026-12-15T23:29:15Z",
+        "url": "https://github.com/sidineyr/python-swirl-statistics/commit/49aab3a6536ebc1758a81578b429289aa7e60b8c",
+        "sha": "49aab3a6536ebc1758a81578b429289aa7e60b8c"
+      },
+      {
+        "title": "docs: orientar a primeira atividade e indicar o estágio de python-swirl-statistics",
+        "date": "2026-12-15T23:23:28Z",
+        "url": "https://github.com/sidineyr/python-swirl-statistics/commit/7fd35ac56534750473c10c58ad461451cc09c882",
+        "sha": "7fd35ac56534750473c10c58ad461451cc09c882"
+      },
       {
         "title": "Adiciona guia ilustrado com três passos específicos para a atividade",
         "date": "2026-12-15T01:20:34Z",
@@ -217,18 +229,6 @@
         "date": "2026-11-08T22:47:17Z",
         "url": "https://github.com/sidineyr/python-swirl-statistics/commit/eb1f8364a20f2a8000ddf260432e2b3dd5670c22",
         "sha": "eb1f8364a20f2a8000ddf260432e2b3dd5670c22"
-      },
-      {
-        "title": "Preserva entrada da Casa de Cursos ao gerar a página inicial",
-        "date": "2026-11-08T17:01:30Z",
-        "url": "https://github.com/sidineyr/python-swirl-statistics/commit/af3d93afeaccd55d21c0b34f9e6533fea6a92970",
-        "sha": "af3d93afeaccd55d21c0b34f9e6533fea6a92970"
-      },
-      {
-        "title": "Integra entrada para o percurso de aprendizagem da Casa de Cursos",
-        "date": "2026-11-08T16:59:51Z",
-        "url": "https://github.com/sidineyr/python-swirl-statistics/commit/cc09ce920123916ffe3a4c46b628072dd45dda34",
-        "sha": "cc09ce920123916ffe3a4c46b628072dd45dda34"
       }
     ],
     "status": "ok"
@@ -236,9 +236,15 @@
   "chemical": {
     "repository": "sidineyr/Chemical",
     "source": "https://github.com/sidineyr/Chemical/commits",
-    "checkedAt": "2026-12-15T13:59:21+00:00",
-    "attemptedAt": "2026-12-15T13:59:21+00:00",
+    "checkedAt": "2026-12-15T23:30:25+00:00",
+    "attemptedAt": "2026-12-15T23:30:25+00:00",
     "items": [
+      {
+        "title": "docs: orientar a primeira atividade e indicar o estágio de Chemical",
+        "date": "2026-12-15T23:23:12Z",
+        "url": "https://github.com/sidineyr/Chemical/commit/aca98dbc915c59d727436d722133d2434f62e69d",
+        "sha": "aca98dbc915c59d727436d722133d2434f62e69d"
+      },
       {
         "title": "Adiciona guia ilustrado com três passos específicos para a atividade",
         "date": "2026-12-15T01:20:36Z",
@@ -262,12 +268,6 @@
         "date": "2026-11-08T22:46:56Z",
         "url": "https://github.com/sidineyr/Chemical/commit/2121ea973f949dc0a9216fe31536768b22e226ed",
         "sha": "2121ea973f949dc0a9216fe31536768b22e226ed"
-      },
-      {
-        "title": "Integra entrada para o percurso de aprendizagem da Casa de Cursos",
-        "date": "2026-11-08T16:59:41Z",
-        "url": "https://github.com/sidineyr/Chemical/commit/55735efd2ba5bbcd007a8a2d4fbdc51dab393f4d",
-        "sha": "55735efd2ba5bbcd007a8a2d4fbdc51dab393f4d"
       }
     ],
     "status": "ok"
@@ -275,9 +275,21 @@
   "filosofia": {
     "repository": "sidineyr/filosofia-aberta",
     "source": "https://github.com/sidineyr/filosofia-aberta/commits",
-    "checkedAt": "2026-12-15T13:59:21+00:00",
-    "attemptedAt": "2026-12-15T13:59:21+00:00",
+    "checkedAt": "2026-12-15T23:30:25+00:00",
+    "attemptedAt": "2026-12-15T23:30:25+00:00",
     "items": [
+      {
+        "title": "Sincronizar 21 páginas com a inclusão do tutor pelo gerador (#3)",
+        "date": "2026-12-15T23:29:12Z",
+        "url": "https://github.com/sidineyr/filosofia-aberta/commit/73782af456b28de38c683c1843ad7b09a1c836f2",
+        "sha": "73782af456b28de38c683c1843ad7b09a1c836f2"
+      },
+      {
+        "title": "docs: orientar a primeira atividade e indicar o estágio de filosofia-aberta",
+        "date": "2026-12-15T23:23:27Z",
+        "url": "https://github.com/sidineyr/filosofia-aberta/commit/433a3f91c9dac27bff91fcb6d3ded27ce7be6f94",
+        "sha": "433a3f91c9dac27bff91fcb6d3ded27ce7be6f94"
+      },
       {
         "title": "Mantém o tutor em cada página gerada do curso de Filosofia",
         "date": "2026-12-15T01:23:31Z",
@@ -295,18 +307,6 @@
         "date": "2026-11-09T11:19:03Z",
         "url": "https://github.com/sidineyr/filosofia-aberta/commit/cec1a4dd5d36c84d66ccc2103305ca2c9f3e1773",
         "sha": "cec1a4dd5d36c84d66ccc2103305ca2c9f3e1773"
-      },
-      {
-        "title": "Atualização",
-        "date": "2026-11-09T11:16:13Z",
-        "url": "https://github.com/sidineyr/filosofia-aberta/commit/ccb58f10e29fab19346bc6a290d2d72f07d52be9",
-        "sha": "ccb58f10e29fab19346bc6a290d2d72f07d52be9"
-      },
-      {
-        "title": "Remove aviso extenso de comissões das páginas e modelos",
-        "date": "2026-11-09T10:34:33Z",
-        "url": "https://github.com/sidineyr/filosofia-aberta/commit/8c4744dc39f407ce1cd73ba2dc50d8697d704e0d",
-        "sha": "8c4744dc39f407ce1cd73ba2dc50d8697d704e0d"
       }
     ],
     "status": "ok"
@@ -314,9 +314,15 @@
   "biosfera": {
     "repository": "sidineyr/biosfera",
     "source": "https://github.com/sidineyr/biosfera/commits",
-    "checkedAt": "2026-12-15T13:59:21+00:00",
-    "attemptedAt": "2026-12-15T13:59:21+00:00",
+    "checkedAt": "2026-12-15T23:30:25+00:00",
+    "attemptedAt": "2026-12-15T23:30:25+00:00",
     "items": [
+      {
+        "title": "docs: orientar a primeira atividade e indicar o estágio de biosfera",
+        "date": "2026-12-15T23:23:26Z",
+        "url": "https://github.com/sidineyr/biosfera/commit/b880af7eed803e894da917def4da6c0b50eac6d2",
+        "sha": "b880af7eed803e894da917def4da6c0b50eac6d2"
+      },
       {
         "title": "Adiciona guia ilustrado com três passos específicos para a atividade",
         "date": "2026-12-15T01:20:38Z",
@@ -340,12 +346,6 @@
         "date": "2026-11-08T16:59:14Z",
         "url": "https://github.com/sidineyr/biosfera/commit/021e5a6c6c5810d66714451b082a984e58b367b8",
         "sha": "021e5a6c6c5810d66714451b082a984e58b367b8"
-      },
-      {
-        "title": "Atualiza guia com 24 produtos conferidos e prioridades de uso",
-        "date": "2026-11-08T00:17:25Z",
-        "url": "https://github.com/sidineyr/biosfera/commit/a44bf90f26f0cb9bc5a3d2c2097217bb12480f23",
-        "sha": "a44bf90f26f0cb9bc5a3d2c2097217bb12480f23"
       }
     ],
     "status": "ok"
@@ -353,8 +353,8 @@
   "atlas": {
     "repository": "sidineyr/atlas-do-sagrado",
     "source": "https://github.com/sidineyr/atlas-do-sagrado/commits",
-    "checkedAt": "2026-12-15T13:59:21+00:00",
-    "attemptedAt": "2026-12-15T13:59:21+00:00",
+    "checkedAt": "2026-12-15T23:30:25+00:00",
+    "attemptedAt": "2026-12-15T23:30:25+00:00",
     "items": [
       {
         "title": "Documenta percurso de aprendizagem inspirado no ART",
@@ -392,9 +392,15 @@
   "bb": {
     "repository": "sidineyr/bb",
     "source": "https://github.com/sidineyr/bb/commits",
-    "checkedAt": "2026-12-15T13:59:21+00:00",
-    "attemptedAt": "2026-12-15T13:59:21+00:00",
+    "checkedAt": "2026-12-15T23:30:25+00:00",
+    "attemptedAt": "2026-12-15T23:30:25+00:00",
     "items": [
+      {
+        "title": "docs: orientar a primeira atividade e indicar o estágio de bb",
+        "date": "2026-12-15T23:23:24Z",
+        "url": "https://github.com/sidineyr/bb/commit/e5cf61187690a9590b44aa72ce4f8bc1040589bc",
+        "sha": "e5cf61187690a9590b44aa72ce4f8bc1040589bc"
+      },
       {
         "title": "Adiciona guia ilustrado com três passos específicos para a atividade",
         "date": "2026-12-15T01:20:40Z",
@@ -418,12 +424,6 @@
         "date": "2026-11-08T16:59:15Z",
         "url": "https://github.com/sidineyr/bb/commit/305bfb6edef44434ffafbaf4e4e5b0b9789a5792",
         "sha": "305bfb6edef44434ffafbaf4e4e5b0b9789a5792"
-      },
-      {
-        "title": "Atualiza guia com 24 produtos conferidos e prioridades de uso",
-        "date": "2026-11-08T00:17:23Z",
-        "url": "https://github.com/sidineyr/bb/commit/700aa1ba511ca2309acc7a3e81972d51e90425c6",
-        "sha": "700aa1ba511ca2309acc7a3e81972d51e90425c6"
       }
     ],
     "status": "ok"
@@ -431,9 +431,15 @@
   "contraprova": {
     "repository": "sidineyr/contraprova",
     "source": "https://github.com/sidineyr/contraprova/commits",
-    "checkedAt": "2026-12-15T13:59:21+00:00",
-    "attemptedAt": "2026-12-15T13:59:21+00:00",
+    "checkedAt": "2026-12-15T23:30:25+00:00",
+    "attemptedAt": "2026-12-15T23:30:25+00:00",
     "items": [
+      {
+        "title": "docs: incluir exercício de leitura crítica com média e mediana",
+        "date": "2026-12-15T23:18:04Z",
+        "url": "https://github.com/sidineyr/contraprova/commit/413fde0207d149f43c85258411d1c8f7be44685a",
+        "sha": "413fde0207d149f43c85258411d1c8f7be44685a"
+      },
       {
         "title": "Fixa runner do teste de navegador em Ubuntu compatível com Playwright",
         "date": "2026-11-08T17:01:07Z",
@@ -457,12 +463,6 @@
         "date": "2026-11-08T00:27:44Z",
         "url": "https://github.com/sidineyr/contraprova/commit/f4a8ad65631169e403f2c21da72b683bef04a3c3",
         "sha": "f4a8ad65631169e403f2c21da72b683bef04a3c3"
-      },
-      {
-        "title": "Adiciona contador público de acessos e integração com o portfólio",
-        "date": "2026-10-16T21:44:08Z",
-        "url": "https://github.com/sidineyr/contraprova/commit/31a690b918dd9b5828ec02a764c4b32f90326fa4",
-        "sha": "31a690b918dd9b5828ec02a764c4b32f90326fa4"
       }
     ],
     "status": "ok"
@@ -470,8 +470,8 @@
   "polliniza": {
     "repository": "sidineyr/Polliniza",
     "source": "https://github.com/sidineyr/Polliniza/commits",
-    "checkedAt": "2026-12-15T13:59:21+00:00",
-    "attemptedAt": "2026-12-15T13:59:21+00:00",
+    "checkedAt": "2026-12-15T23:30:25+00:00",
+    "attemptedAt": "2026-12-15T23:30:25+00:00",
     "items": [
       {
         "title": "Integra anúncio manual da Casa de Cursos somente no rodapé",
@@ -509,8 +509,8 @@
   "universidade": {
     "repository": "sidineyr/sidineyr.github.io",
     "source": "https://github.com/sidineyr/sidineyr.github.io/commits/main/universidade",
-    "checkedAt": "2026-12-15T13:59:21+00:00",
-    "attemptedAt": "2026-12-15T13:59:21+00:00",
+    "checkedAt": "2026-12-15T23:30:25+00:00",
+    "attemptedAt": "2026-12-15T23:30:25+00:00",
     "items": [
       {
         "title": "Integra tutor ilustrado, tema psicodélico acessível e Math! no sitemap",
@@ -548,9 +548,27 @@
   "callguid": {
     "repository": "sidineyr/callguid",
     "source": "https://github.com/sidineyr/callguid/commits",
-    "checkedAt": "2026-12-15T13:59:21+00:00",
-    "attemptedAt": "2026-12-15T13:59:21+00:00",
+    "checkedAt": "2026-12-15T23:30:25+00:00",
+    "attemptedAt": "2026-12-15T23:30:25+00:00",
     "items": [
+      {
+        "title": "Reconhecer “Vamos escrever” no APK e corrigir a legenda da galeria (#8)",
+        "date": "2026-12-15T23:29:09Z",
+        "url": "https://github.com/sidineyr/callguid/commit/26722af88db2a4a5e147055a22bb9c0331454c4b",
+        "sha": "26722af88db2a4a5e147055a22bb9c0331454c4b"
+      },
+      {
+        "title": "docs: orientar a primeira atividade e indicar o estágio de callguid",
+        "date": "2026-12-15T23:23:14Z",
+        "url": "https://github.com/sidineyr/callguid/commit/57ca0c98ef3932587d909b81e2572c6349657ea1",
+        "sha": "57ca0c98ef3932587d909b81e2572c6349657ea1"
+      },
+      {
+        "title": "docs: distinguir Letra Perfeita, teste interno e APK anterior",
+        "date": "2026-12-15T23:18:02Z",
+        "url": "https://github.com/sidineyr/callguid/commit/c7c0933ba7d1842b679245379d92693fd82be463",
+        "sha": "c7c0933ba7d1842b679245379d92693fd82be463"
+      },
       {
         "title": "Adiciona guia ilustrado com três passos específicos para a atividade",
         "date": "2026-12-15T01:20:41Z",
@@ -562,24 +580,6 @@
         "date": "2026-12-15T01:02:38Z",
         "url": "https://github.com/sidineyr/callguid/commit/b2f15f7ef482735318db511e9d1a5e7fb0a2dc77",
         "sha": "b2f15f7ef482735318db511e9d1a5e7fb0a2dc77"
-      },
-      {
-        "title": "Documenta estado e próximos passos em 14/12/2026",
-        "date": "2026-12-15T00:37:13Z",
-        "url": "https://github.com/sidineyr/callguid/commit/ff0ad1946b14304fac5e979cb397fc45c2b89493",
-        "sha": "ff0ad1946b14304fac5e979cb397fc45c2b89493"
-      },
-      {
-        "title": "Esclarece distribuição pelo GitHub e espera pela autorização do Google",
-        "date": "2026-12-05T23:41:26Z",
-        "url": "https://github.com/sidineyr/callguid/commit/1bb7e6968998c9e3736859f823838770cfb935e7",
-        "sha": "1bb7e6968998c9e3736859f823838770cfb935e7"
-      },
-      {
-        "title": "Integra percurso inicial da Casa de Cursos ao projeto",
-        "date": "2026-11-08T16:58:59Z",
-        "url": "https://github.com/sidineyr/callguid/commit/8fe043ee3de12362f55c6514bc90c4a405cd4b24",
-        "sha": "8fe043ee3de12362f55c6514bc90c4a405cd4b24"
       }
     ],
     "status": "ok"
