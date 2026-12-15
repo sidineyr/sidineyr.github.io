@@ -45,6 +45,12 @@
     @media(prefers-reduced-motion:no-preference){.launch:hover .portrait{transform:rotate(-8deg)}.portrait{transition:transform .22s ease}}
     </style><button class="launch" aria-label="Abrir guia do tutor" aria-haspopup="dialog"><i class="portrait"></i><span>Guia do tutor</span></button>
     <dialog aria-labelledby="topic" aria-describedby="tip"><section><header><b></b><button class="close">Fechar</button></header><div aria-live="polite" aria-atomic="true"><i class="portrait"></i><h2 id="topic"></h2><p id="tip"></p></div><footer><button class="back">Voltar</button><button class="next">Avançar</button></footer></section></dialog>`;
+  if (key === 'art') {
+    // A abertura do ateliê tem o próprio diálogo e ocupa a tela por até 20 s.
+    const style = document.createElement('style');
+    style.textContent = 'body:has(#view > .loading,dialog.atelier-intro[open]) #sr-guia {display:none!important}';
+    document.head.append(style);
+  }
   document.body.append(host);
   const get=s=>root.querySelector(s), dialog=get('dialog'), launch=get('.launch');
   let current=key,step=0,returnTo;
