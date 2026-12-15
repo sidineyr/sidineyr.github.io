@@ -1,5 +1,7 @@
 # Projetos de Sidiney Rodrigues
 
+**Portfólio de produtos e experiências educacionais.** Para avaliar meu trabalho como conteudista e curador em EdTech, dados e caligrafia, explore as [seis amostras em português, inglês e espanhol](https://sidineyr.github.io/conteudo/), começando por CallGuide, da Letra Perfeita. Cada projeto tem condições próprias de reutilização. Não há licença geral declarada na raiz deste portfólio.
+
 ## Portfólio profissional — 14/12/2026
 
 A página inicial apresenta uma atividade de estatística com dados fictícios da oficina Python Swirl. Quatro trajetos duram dez minutos. Ao variar o quinto de 10 a 90 minutos, a média varia de 10 a 26 minutos e a mediana permanece em 10. A atividade funciona no navegador sem enviar respostas.
